@@ -26,18 +26,18 @@ active   = { fg = "#101010", bg = "#d9ba73", bold = true }
 inactive = { fg = "#777777", bg = "#272727" }
 
 [mode]
-normal_main = { fg = "#101010", bg = "#ffffff", bold = true }
-normal_alt  = { fg = "#ffffff", bg = "#272727" }
+normal_main = { fg = "#101010", bg = "#d9ba73", bold = true }
+normal_alt  = { fg = "#d9ba73", bg = "#272727" }
 
-select_main = { fg = "#101010", bg = "#d9ba73", bold = true }
-select_alt  = { fg = "#d9ba73", bg = "#272727" }
+select_main = { fg = "#101010", bg = "#ffffff", bold = true }
+select_alt  = { fg = "#ffffff", bg = "#272727" }
 
 unset_main = { fg = "#101010", bg = "#ff7676", bold = true }
 unset_alt  = { fg = "#ff7676", bg = "#272727" }
 
 [indicator]
 parent  = { bg = "#272727" }
-current = { fg = "#ffffff", bg = "#272727", bold = true }
+current = { bg = "#272727", bold = true }
 preview = { underline = true }
 
 [status]
